@@ -1,0 +1,12 @@
+name: model_b_effnetb4
+model: efficientnet_b4
+input_size: 512
+batch_size: 16
+epochs: 30
+head_only_epochs: 2
+lr_backbone: 1.0e-4
+lr_head: 1.0e-3
+weight_decay: 0.05
+eta_min: 1.0e-6
+early_stop_patience: 7
+seed: 42

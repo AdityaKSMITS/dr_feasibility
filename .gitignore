@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datasets (large, re-downloadable)
+data/aptos/*
+data/idrid/*
+data/messidor2/*
+!data/*/.gitkeep
+
+# Model outputs
+checkpoints/*
+!checkpoints/.gitkeep
+splits/*
+!splits/.gitkeep
+results/*
+!results/*/.gitkeep
+
+# Kaggle credentials
+kaggle.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
